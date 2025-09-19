@@ -1,0 +1,30 @@
+.hide-when-mobile{
+  flex-direction: column;
+  align-items:center;
+}
+.flex{
+  flex-direction: column;
+}
+.sub-ul{
+  top: 10px;
+    left: 144px;
+}
+.fa-solid{
+  top: 0 !important;
+}
+main{
+  font-size: 20px;
+}
+.section.sidebar{
+  width: 25%;
+}
+.section .sec {
+  flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items:center;
+}
+.section .container{
+  width: calc(72%);
+
+}

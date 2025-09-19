@@ -1,0 +1,25 @@
+.flex{
+  display: none;
+}
+.active-mobile{
+  display: block;
+}
+.fa-chevron-circle-down {
+  display: block !important;
+  position: absolute;
+  top: 70px;
+  font-size: 25px;
+}
+.fa-solid{
+     right: 30px;
+  top: 4px !important;
+}
+.section .sidebar{
+  display: none;
+}
+.section .container {
+  width: calc(117%);
+}
+.section .sec{
+  flex-wrap: wrap;
+}

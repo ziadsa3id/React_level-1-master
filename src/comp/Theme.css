@@ -1,0 +1,50 @@
+.theme-btn {
+  outline: 0;
+  cursor: pointer;
+  font-size: 1.2rem;
+  background-color: transparent;
+  border: none;
+  color: wheat;
+}
+.Theme.dark {
+  background-color: #242424;
+  color: white;
+}
+.Theme.light {
+  background-color: white;
+  color: black;
+}
+.Theme.dark main {
+  color: white;
+}
+.Theme.dark footer {
+  background-color: #242424;
+}
+.Theme.dark header {
+  background-color: #242424;
+}
+.Theme.dark .fa-moon {
+  display: none;
+  color: white;
+}
+.fa-moon {
+  color: black;
+
+}
+.Theme.Light .fa-sun {
+  display: none;
+}
+.fa-sun {
+  color: yellow;
+}
+.fa-solid {
+  position: relative;
+  top: 20px;
+  font-size: 20px;
+  margin-right: 60px;
+}
+.fa-solid:hover {
+cursor: pointer;
+font-size: 22px;
+transition: all .2s;
+}

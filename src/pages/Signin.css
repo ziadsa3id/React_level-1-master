@@ -1,0 +1,73 @@
+.forgetPassword{
+  background-color: whitesmoke;
+  width: 400px;
+  height: 333px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  /* scale: 1; */
+  transition: 1s;
+  transform: translateY(0);
+
+}
+.hide-forgetPassword{
+/* scale: 0;     */
+
+
+transform: translateY(-100vh);
+
+
+
+}
+
+.forgetPassword input {
+  border: 1px solid #444;
+  width: 65%;
+}
+.forgetPassword .fa-times{
+  color: #444;
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  font-size: 30px;
+  cursor: pointer;
+
+}
+.fa-times:hover{
+  color: orange;
+  transform:rotate(180deg);
+  font-size: 31px;
+  transition: 0.3s;
+}
+.forgetPassword p {
+  color: #444;
+  font-size: 14px;
+}
+.check-Email{
+  /* display: none; */
+
+}
+.btn-forget{
+  color: cadetblue;
+  text-decoration: underline;
+  cursor: pointer;
+
+}
+.Light .forgetPassword{
+  background-color: #6f92a0;
+}
+.Light .fa-times{
+  color: white;
+}
+.Light .fa-times:hover{
+  color: orange;
+}
+.Light .forgetPassword p {
+  color: white;
+}
+  .active-info{
+    display: block;
+  }

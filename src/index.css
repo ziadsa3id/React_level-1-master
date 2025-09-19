@@ -1,0 +1,150 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.title,
+h2 {
+  text-align: center;
+}
+/*
+ ======================
+ Sign-in / Sign-up
+ ======================
+ */
+button {
+  cursor: pointer;
+}
+button:hover {
+  scale: 1.05;
+  transition: all 0.15s;
+}
+button:active {
+  scale: 0.9;
+}
+form {
+  display: flex;
+  flex-direction: column;
+}
+div h5 {
+  margin-bottom: 20px;
+  font-weight: 100;
+}
+form h4 {
+  margin-bottom: 15px;
+}
+form input {
+  margin-bottom: 18px;
+  padding: 10px;
+  border: 1px solid blanchedalmond;
+  border-radius: 5px;
+  color: black;
+}
+form button {
+  padding: 10px;
+  border: 1px solid blanchedalmond;
+  border-radius: 5px;
+  background-color: cadetblue;
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+form p {
+  font-size: 16px;
+  font-weight: 100;
+}
+form p a {
+  text-decoration: underline;
+  color: cadetblue;
+}
+form button:active {
+  scale: 0.9;
+  border-radius: 0;
+}
+.Light form h4 {
+  color: black;
+}
+.Light form p {
+  color: black;
+}
+.Light form button {
+  background-color: rgb(86, 193, 209);
+  color: white;
+}
+.Light form p a {
+  color: darkolivegreen;
+}
+.Light .pls {
+  color: black;
+}
+.Light .main-link {
+  color: #111;
+}
+.Light h1 a {
+  color: #111;
+}
+.Light footer {
+  color: #111;
+}
+.delete {
+  padding: 15px;
+  background-color: red;
+  color: "white";
+  border-radius: 5px;
+  font-size: 20px;
+}
+.Light p {
+  color: #111;
+}
+.loading{
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  border-top: 3px solid red;
+  border-right: 3px solid red;
+  animation: loading 1s infinite linear;
+}
+@keyframes loading {
+  0%{
+    transform: rotate(0);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+}
+.Light .sidebar button{
+  background-color: #dcd8d82b;
+  color: #111;
+  box-shadow: 0 0 2px #0b232324;  
+}
+.Light .wrapper p
+{
+  color: #111;
+}
+.Light .wrapper h1{
+  color: #111;
+}
+.Light .price-cat{
+  color: #111;
+}
+.Light .price-p{
+  color: rgb(1, 82, 82);
+}
+.Light .outline{
+  color: #111;
+  border: 1px solid rgba(1, 1, 1, 0.6);
+}
+.Light .sec .container{
+  background-color: aliceblue;
+}
+.Light .list-group {
+  box-shadow: 0 0 5px #0b232324;
+}
+.Light div h5,
+.Light div h5 time {
+  color: #111;
+}
